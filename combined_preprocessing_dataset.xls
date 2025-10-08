@@ -1,0 +1,11 @@
+ID,Name,Age,Gender,Department,Salary,Income,LoanAmount,CreditScore,City,Membership,Advertising,Price,Discount,Sales
+1,Arun Kumar,28,Male,Sales,35000,40000,20000,720,Chennai,Premium,5000,25000,10,18000
+2,Meena Devi,34,Female,HR,48000,52000,25000,680,Coimbatore,Basic,3000,22000,5,15000
+3,Rajesh K,45,Male,Finance,,61000,35000,740,Bangalore,Free,4000,27000,15,23000
+4,Divya M,,Female,Marketing,62000,70000,30000,710,Chennai,Premium,4500,26000,8,21000
+5,Karthik R,39,Male,Sales,58000,,40000,650,Coimbatore,Gold,5500,28000,12,24000
+6,Anita S,31,Female,Finance,49000,53000,,690,Bangalore,,5000,20000,7,16000
+7,Ravi T,27,Male,HR,32000,37000,18000,705,Chennai,Basic,2500,19000,5,14000
+8,Swathi L,50,Female,Finance,65000,68000,50000,750,Coimbatore,Premium,6000,30000,20,30000
+9,Manoj B,42,Male,,55000,60000,37000,670,Bangalore,Free,3500,24000,11,20000
+10,Lavanya P,36,Female,Marketing,48000,51000,29000,,Chennai,Gold,4200,26000,9,19000
